@@ -3,24 +3,24 @@ module code.cloudfoundry.org/volumedriver
 go 1.27.3
 
 require (
-	code.cloudfoundry.org/dockerdriver v0.119.0
-	code.cloudfoundry.org/goshims v0.124.0
-	code.cloudfoundry.org/lager/v3 v3.98.0
+	code.cloudfoundry.org/dockerdriver v0.120.0
+	code.cloudfoundry.org/goshims v0.125.0
+	code.cloudfoundry.org/lager/v3 v3.99.0
 	github.com/maxbrunsfeld/counterfeiter/v6 v6.9.0
-	github.com/onsi/ginkgo/v2 v2.37.0
-	github.com/onsi/gomega v1.45.0
+	github.com/onsi/ginkgo/v2 v2.39.1
+	github.com/onsi/gomega v1.47.1
 )
 
 require (
-	code.cloudfoundry.org/cfhttp/v2 v2.106.0 // indirect
-	code.cloudfoundry.org/clock v1.99.0 // indirect
-	code.cloudfoundry.org/tlsconfig v0.75.0 // indirect
+	code.cloudfoundry.org/cfhttp/v2 v2.107.0 // indirect
+	code.cloudfoundry.org/clock v1.100.0 // indirect
+	code.cloudfoundry.org/tlsconfig v0.76.0 // indirect
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
 	github.com/bmizerany/pat v0.0.0-20210406213842-e4b6760bdd6f // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-task/slim-sprig/v3 v3.0.0 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
-	github.com/google/pprof v0.0.0-20261211224611-a146631e369a // indirect
+	github.com/google/pprof v0.0.0-20261213200306-ca7c90aa472b // indirect
 	github.com/openzipkin/zipkin-go v0.4.3 // indirect
 	github.com/tedsuo/rata v1.0.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
